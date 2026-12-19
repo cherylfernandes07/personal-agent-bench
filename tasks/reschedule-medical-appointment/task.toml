@@ -4,11 +4,11 @@ artifacts = [{ source = "/export/grade.json", service = "world" }]
 
 [task]
 name = "traceroot/reschedule-medical-appointment"
-description = "book / medium / personal"
+description = "book / easy / personal"
 keywords = ["personal-agent", "book"]
 
 [metadata]
-difficulty = "medium"
+difficulty = "easy"
 category = "book"
 tags = ["public", "personal"]
 
